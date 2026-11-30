@@ -1,0 +1,11 @@
+# Entorno y temporales
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+
+# Datos de MovieLens (su licencia no permite redistribuirlos) y modelo derivado.
+# Cada persona los genera con: python -m recomendador entrenar
+data/
+modelo/

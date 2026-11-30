@@ -1,0 +1,13 @@
+# Recomendación (uso diario)
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2,<3        # PySpark todavía no soporta pandas 3
+rapidfuzz>=3.0
+certifi               # raíces TLS para la descarga de datos
+streamlit>=1.40
+
+# Entrenamiento y evaluación (requiere Java 17 o 21)
+pyspark>=4.0,<5
+
+# Pruebas
+pytest>=8
